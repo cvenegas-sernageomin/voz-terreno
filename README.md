@@ -121,7 +121,7 @@ y prisa, va a ser peor: conviene medirlo con voz real antes de sacar conclusione
 
 ## Licencia y cómo citar
 
-© 2026 SERNAGEOMIN / Carlos Venegas Benavides. El trabajo original de este repositorio se distribuye bajo
+© 2026 Terralabia (terralabia@proton.me). El trabajo original de este repositorio se distribuye bajo
 **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es)**: se puede compartir y adaptar
 **citando la fuente** y **sin fines comerciales**. Ver [`LICENSE`](LICENSE).
 
